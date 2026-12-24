@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>White Flat Melissia · Διαμέρισμα στα Μελίσσια</title>
+<meta name="description" content="Φωτεινό διαμέρισμα με μεγάλη βεράντα στα Μελίσσια. 3 υπνοδωμάτια, έως 5 άτομα, δωρεάν πάρκινγκ.">
+<meta property="og:title" content="White Flat Melissia">
+<meta property="og:description" content="Φωτεινό διαμέρισμα με μεγάλη βεράντα στα Μελίσσια. 3 υπνοδωμάτια, έως 5 άτομα.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:FLAR,wght@0..100,300..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%231f3f9e'/><rect x='8' y='7' width='16' height='18' fill='white'/></svg>">
+</head>
+<body>
+<header class="nav" id="top">
+  <a class="brand" href="#top">White Flat</a>
+  <nav class="nav-links">
+    <a href="#home" data-en="The flat">Το διαμέρισμα</a>
+    <a href="#gallery" data-en="Photos">Φωτογραφίες</a>
+    <a href="#availability" data-en="Availability">Διαθεσιμότητα</a>
+    <a href="#area" data-en="The area">Η περιοχή</a>
+    <a href="#contact" data-en="Contact">Επικοινωνία</a>
+  </nav>
+  <div class="nav-right">
+    <button class="lang" id="langToggle" type="button">English</button>
+    <button class="burger" id="menuOpen" type="button" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+<div class="menu" id="menu" hidden>
+  <button class="menu-close" id="menuClose" type="button" aria-label="Close">×</button>
+  <nav>
+    <a href="#home" data-en="The flat">Το διαμέρισμα</a>
+    <a href="#gallery" data-en="Photos">Φωτογραφίες</a>
+    <a href="#availability" data-en="Availability">Διαθεσιμότητα</a>
+    <a href="#area" data-en="The area">Η περιοχή</a>
+    <a href="#contact" data-en="Contact">Επικοινωνία</a>
+  </nav>
+</div>
+
+<main>
+<section class="hero">
+  <div class="hero-text">
+    <h1>White Flat <span data-en="Melissia">Μελίσσια</span></h1>
+    <div class="hero-side">
+      <p data-en="A bright three-bedroom flat with a big, leafy balcony, in a quiet northern suburb of Athens.">Ένα φωτεινό διαμέρισμα τριών υπνοδωματίων με μεγάλη, καταπράσινη βεράντα, σε ήσυχη γειτονιά στα βόρεια της Αθήνας.</p>
+      <div class="actions">
+        <a class="btn btn-solid" href="#availability" data-en="Choose dates">Διαλέξτε ημερομηνίες</a>
+        <a class="btn btn-line airbnb-link" href="#" target="_blank" rel="noopener" data-en="See it on Airbnb">Δείτε το στο Airbnb</a>
+      </div>
+    </div>
+  </div>
+  <img class="hero-img" data-photo="living-1" alt="">
+  <ul class="facts">
+    <li data-en="Up to 5 guests">Έως 5 άτομα</li>
+    <li data-en="3 bedrooms">3 υπνοδωμάτια</li>
+    <li data-en="Bathroom and second toilet">Μπάνιο και δεύτερη τουαλέτα</li>
+    <li data-en="Free parking">Δωρεάν πάρκινγκ</li>
+    <li id="rating"></li>
+  </ul>
+</section>
+
+<section class="wrap" id="home">
+  <div class="room">
+    <img data-photo="living-2" alt="" loading="lazy">
+    <div>
+      <h2 data-en="Room for everyone to sit down together">Χώρος για να καθίσετε όλοι μαζί</h2>
+      <p data-en="The living room opens onto the balcony and has a fireplace, two sofas, a TV and a large dining table. Air conditioning in summer, heating in winter.">Το σαλόνι βγαίνει στη βεράντα και έχει τζάκι, δύο καναπέδες, τηλεόραση και μεγάλη τραπεζαρία. Κλιματισμός το καλοκαίρι, θέρμανση τον χειμώνα.</p>
+    </div>
+  </div>
+  <div class="room flip">
+    <img data-photo="kitchen-2" alt="" loading="lazy">
+    <div>
+      <h2 data-en="A kitchen you can really cook in">Κουζίνα για κανονικό μαγείρεμα</h2>
+      <p data-en="Oven, stove, fridge with freezer, dishwasher, coffee maker, kettle, toaster and blender, with a table for breakfast by the window.">Φούρνος, εστίες, ψυγείο με καταψύκτη, πλυντήριο πιάτων, καφετιέρα, βραστήρας, τοστιέρα και μπλέντερ, και ένα τραπέζι για πρωινό δίπλα στο παράθυρο.</p>
+    </div>
+  </div>
+  <div class="beds">
+    <h2 data-en="Three bedrooms">Τρία υπνοδωμάτια</h2>
+    <div class="beds-grid">
+      <figure><img data-photo="bed-3" alt="" loading="lazy"><figcaption data-en="King-size bed">Διπλό κρεβάτι king size</figcaption></figure>
+      <figure><img data-photo="bed-1" alt="" loading="lazy"><figcaption data-en="Small double bed and a desk">Μικρό διπλό κρεβάτι και γραφείο</figcaption></figure>
+      <figure><img data-photo="bed-5" alt="" loading="lazy"><figcaption data-en="Single bed by the window">Μονό κρεβάτι δίπλα στο παράθυρο</figcaption></figure>
+    </div>
+    <p data-en="Travelling with a baby? We have a high chair, and a crib if you ask for it.">Έρχεστε με μωρό; Υπάρχει καρεκλάκι φαγητού, και κούνια αν τη ζητήσετε.</p>
+  </div>
+</section>
+
+<section class="balcony">
+  <img data-photo="table" alt="" loading="lazy">
+  <div class="balcony-text">
+    <h2 data-en="Dinner is on the balcony">Το βραδινό είναι στη βεράντα</h2>
+    <p data-en="A long table, an electric grill and plenty of plants. In the morning, two armchairs in the shade for coffee.">Μεγάλο τραπέζι, ηλεκτρική ψησταριά και πολλά φυτά. Το πρωί, δύο πολυθρόνες στη σκιά για τον καφέ.</p>
+  </div>
+  <img data-photo="balcony-1" alt="" loading="lazy">
+</section>
+
+<section class="wrap amen">
+  <h2 data-en="What you'll find">Τι θα βρείτε</h2>
+  <div class="amen-grid">
+    <div><h3 data-en="In the flat">Στο διαμέρισμα</h3><ul>
+      <li data-en="Wifi and ethernet connection">Wifi και σύνδεση ethernet</li><li data-en="Desk for work">Γραφείο για εργασία</li><li data-en="Air conditioning and heating">Κλιματισμός και θέρμανση</li><li data-en="TV and sound system">Τηλεόραση και ηχοσύστημα</li></ul></div>
+    <div><h3 data-en="For your clothes and bath">Για ρούχα και μπάνιο</h3><ul>
+      <li data-en="Washing machine and drying rack">Πλυντήριο ρούχων και απλώστρα</li><li data-en="Iron and hangers">Σίδερο και κρεμάστρες</li><li data-en="Bathtub and hair dryer">Μπανιέρα και πιστολάκι</li><li data-en="Bed linen, shampoo and shower gel">Σεντόνια, σαμπουάν και αφρόλουτρο</li></ul></div>
+    <div><h3 data-en="In the building">Στο κτίριο</h3><ul>
+      <li data-en="Free parking on the premises">Δωρεάν πάρκινγκ στο κτίριο</li><li data-en="Free parking on the street">Δωρεάν πάρκινγκ στον δρόμο</li><li data-en="Elevator">Ασανσέρ</li></ul></div>
+    <div><h3 data-en="House rules">Κανόνες του σπιτιού</h3><ul>
+      <li data-en="Check-in 3 pm to midnight, check-out by 11 am">Άφιξη 15:00 με 00:00, αναχώρηση έως 11:00</li><li data-en="Quiet hours 11 pm to 7 am">Ώρες ησυχίας 23:00 με 07:00</li><li data-en="No smoking or vaping">Χωρίς κάπνισμα και ηλεκτρονικό τσιγάρο</li><li data-en="No pets, no parties">Χωρίς κατοικίδια και πάρτι</li></ul></div>
+  </div>
+</section>
+
+<section class="wrap" id="gallery">
+  <h2 data-en="Photos">Φωτογραφίες</h2>
+  <div class="gallery" id="galleryGrid"></div>
+</section>
+
+<section class="cal-sec" id="availability">
+  <div class="wrap">
+    <h2 data-en="Choose your dates">Διαλέξτε ημερομηνίες</h2>
+    <div class="cal" id="calendar">
+      <div class="cal-nav">
+        <button type="button" class="cal-btn" id="calPrev" aria-label="Previous month">←</button>
+        <button type="button" class="cal-btn" id="calNext" aria-label="Next month">→</button>
+      </div>
+      <div class="cal-months" id="calMonths"></div>
+      <p class="cal-hint" id="calHint" aria-live="polite"></p>
+      <div class="cal-picked">
+        <div><span class="sel-label" data-en="Arrival">Άφιξη</span><strong id="selIn">—</strong></div>
+        <div><span class="sel-label" data-en="Departure">Αναχώρηση</span><strong id="selOut">—</strong></div>
+        <div><span class="sel-label" data-en="Nights">Βράδια</span><strong id="selNights">—</strong></div>
+        <label><span class="sel-label" data-en="Guests">Άτομα</span><select id="selGuests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select></label>
+        <button class="sel-clear" id="selClear" type="button" data-en="Clear dates">Καθαρισμός</button>
+      </div>
+      <div class="actions">
+        <a class="btn btn-solid contact-whatsapp" id="calWa" href="#" target="_blank" rel="noopener" data-en="Ask about your dates">Ρωτήστε για τις ημερομηνίες σας</a>
+        <a class="btn btn-line airbnb-link" href="#" target="_blank" rel="noopener" data-en="Book on Airbnb">Κράτηση στο Airbnb</a>
+      </div>
+      <div class="cal-legend">
+        <span><i class="lg"></i><span data-en="Available">Διαθέσιμο</span></span>
+        <span><i class="lg lg-booked"></i><span data-en="Booked">Κλεισμένο</span></span>
+      </div>
+      <p class="cal-updated" id="calUpdated"></p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap area" id="area">
+  <div>
+    <h2 data-en="Melissia, at the foot of Mount Penteli">Μελίσσια, στους πρόποδες της Πεντέλης</h2>
+    <p data-en="A quiet, green suburb where you can do most things on foot: restaurants, cafés and shops are around Agiou Georgiou square, a short walk away.">Ήσυχο, πράσινο προάστιο όπου τα περισσότερα γίνονται με τα πόδια: εστιατόρια, καφέ και μαγαζιά είναι γύρω από την πλατεία Αγίου Γεωργίου, λίγο πιο κάτω.</p>
+    <dl>
+      <dt data-en="Penteli">Πεντέλη</dt><dd data-en="Walks on the mountain and views over Attica.">Περίπατοι στο βουνό και θέα σε όλη την Αττική.</dd>
+      <dt data-en="Kifissia">Κηφισιά</dt><dd data-en="Old villas, shops and pastry shops.">Παλιές επαύλεις, μαγαζιά και ζαχαροπλαστεία.</dd>
+      <dt data-en="Marousi">Μαρούσι</dt><dd data-en="The Olympic Stadium (OAKA) and large shopping centres.">Το Ολυμπιακό Στάδιο (ΟΑΚΑ) και μεγάλα εμπορικά κέντρα.</dd>
+      <dt data-en="Central Athens">Κέντρο της Αθήνας</dt><dd data-en="The Acropolis, Plaka and the museums, about 14 km away.">Ακρόπολη, Πλάκα και μουσεία, περίπου 14 χλμ. μακριά.</dd>
+    </dl>
+  </div>
+  <iframe title="Χάρτης: Μελίσσια" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=%CE%9C%CE%B5%CE%BB%CE%AF%CF%83%CF%83%CE%B9%CE%B1+%CE%91%CF%84%CF%84%CE%B9%CE%BA%CE%AE&z=14&output=embed"></iframe>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2 data-en="Write to Georgia">Γράψτε στη Γεωργία</h2>
+    <p data-en="For bookings and any question about the flat or the area.">Για κράτηση και για ό,τι θέλετε να ρωτήσετε για το σπίτι ή την περιοχή.</p>
+    <div class="actions">
+      <a class="btn btn-white contact-whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn btn-ghost contact-email" href="#">Email</a>
+      <a class="btn btn-ghost contact-phone phone-num" href="#"></a>
+      <a class="btn btn-ghost contact-instagram" href="#" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">© <span id="year"></span> White Flat Melissia<span class="ama-wrap"> · <span data-en="Property Reg. No.">ΑΜΑ</span> <span id="ama"></span></span></footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo" hidden>
+  <button class="lb-btn lb-close" type="button" aria-label="Close">×</button>
+  <button class="lb-btn lb-prev" type="button" aria-label="Previous">←</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="lb-btn lb-next" type="button" aria-label="Next">→</button>
+</div>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
